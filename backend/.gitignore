@@ -15,6 +15,5 @@ dependency-reduced-pom.xml
 
 # Environment / secrets
 *.properties
-*.yml
+
 *.yaml
-!application.yml.bak
